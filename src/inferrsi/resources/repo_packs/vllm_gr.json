@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "vllm_gr",
+  "source_repository": "vllm-project/vllm-gr",
+  "execution_support": "caller_supplied_external_commands",
+  "scenarios": [
+    "recommendation.next_item",
+    "recommendation.beam_search",
+    "recommendation.accuracy"
+  ],
+  "backend_compatibility": {
+    "cuda": "unverified",
+    "rocm": "unverified",
+    "ascend": "unverified"
+  },
+  "notes": [
+    "This descriptor does not claim a built-in model launcher or a validated accelerator matrix.",
+    "Freeze the actual repository and dependency tuple before measuring.",
+    "Generative recommendation serving (beam search over item IDs); the packaged",
+    "OneRec benchmarks live in the target repository under benchmarks/."
+  ]
+}
